@@ -1,0 +1,22 @@
+<?php
+
+namespace Database\Seeders;
+
+use Illuminate\Database\Seeder;
+
+class DatabaseSeeder extends Seeder
+{
+    public function run(): void
+    {
+        $this->call([
+            RoleSeeder::class,
+            CabangSeeder::class,
+            UserSeeder::class,
+            KategoriSeeder::class,
+            SatuanSeeder::class,
+            BarangSeeder::class,
+            ApprovalFlowSeeder::class,
+            SuratPermintaanSeeder::class,
+        ]);
+    }
+}
